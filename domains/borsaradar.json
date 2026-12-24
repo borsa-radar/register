@@ -1,1 +1,9 @@
-
+{
+  "description": "Borsa Radar - Live BIST News Dashboard",
+  "owner": {
+    "username": "borsa-radar"
+  },
+  "record": {
+    "CNAME": "borsa-radar.github.io"
+  }
+}
